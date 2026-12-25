@@ -74,6 +74,25 @@ Each successful interaction is stored in chat_history.json with three fields.
 
 The history file is generated automatically and excluded from version control.
 
+## Screenshots
+
+### Chatbot Interface
+
+![Chatbot Interface](screenshots/chat_interface.webp)
+
+### Recent Questions
+
+The sidebar displays the 10 most recent questions.
+
+![Recent Questions](screenshots/chat_history_1.webp)
+
+### Persistent JSON Storage
+
+Each interaction stores the query, response and timestamp.
+
+![JSON History Part 1](screenshots/chat_history_2.webp)
+
+![JSON History Part 2](screenshots/chat_history_3.webp)
 ## Author
 
 Thotakuri Ram Charan  
